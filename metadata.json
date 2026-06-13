@@ -1,0 +1,6 @@
+{
+  "name": "Messagerie ArchSpec",
+  "description": "WhatsApp-like Scalable E2EE Architecture & Clean Architecture Spec Simulator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
